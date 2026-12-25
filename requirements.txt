@@ -1,0 +1,12 @@
+# PyTorch with CUDA 12.8 (Windows/Linux, NVIDIA GPU):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+torch>=2.6
+torchvision>=0.21
+timm>=1.0.32
+numpy
+pandas
+scikit-learn
+matplotlib
+opencv-python-headless
+ipykernel
+nbconvert

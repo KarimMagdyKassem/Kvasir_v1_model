@@ -1,0 +1,18 @@
+# data and generated files that are too large or can be rebuilt
+cache/
+results/checkpoints/
+pretrained/
+kvasir-dataset/
+kvasir-dataset-features/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# model weights (licence and size) and the report
+*.pt
+*.pth
+*.docx
+*.pdf
